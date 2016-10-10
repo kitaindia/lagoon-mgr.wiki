@@ -25,10 +25,10 @@ https://lagoon-manager.herokuapp.com/
 レビュアーにレビューをお願いしたいアプリのURLはNEWボタンや、CSV Importボタンから登録することができます。
 
 **Google play url**
-* _https://play.google.com/store/apps/details?id=<package_name>_　のようなGoogle Play内のアプリのURLを登録できます。
+* _https://play.google.com/store/apps/details?id=package_name_　のようなGoogle Play内のアプリのURLを登録できます。
 
 **Itunes url**
-* _https://itunes.apple.com/<country>/app/<app–name>/id<app-ID>?mt=8_ のようなItunes App Store内のアプリのURLを登録できます。
+* _https://itunes.apple.com/country/app/app–name/id=app-ID?mt=8_ のようなItunes App Store内のアプリのURLを登録できます。
 
 登録すると、URL先のアプリデータの取得を行い、正しいURLであればアプリの詳細が自動で取得されます。
 
